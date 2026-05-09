@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<portfolio>
+    
+    <!-- 1. قسم الرئيسية (Hero) -->
+    <hero>
+        <subtitle>Software Engineering Student</subtitle>
+        <title>Abdulelah Alrashidi</title>
+        <description>Specializing in Software Engineering at the University of Hail. Passionate about building scalable applications and exploring the intersection of DevOps and Cloud Computing.</description>
+        <hire_link>#contact</hire_link>
+        <resume_link>#</resume_link>
+        <image>Portfolio New 1/img/logo-abdulelsh.png</image>
+    </hero>
+
+    <!-- 2. قسم النبذة (About Me) -->
+    <about>
+        <subtitle>About Me</subtitle>
+        <title>I'm a Software Engineer</title>
+        <headline>Focused on Building Efficient &amp; Scalable Solutions</headline>
+        <description>I am a software engineering student with expertise in Java, Python, and SQL. I have hands-on experience in full-stack development, cloud hosting simulations, and creating intuitive user interfaces for complex data analysis.</description>
+        <bullets>
+            <bullet>UX/UI Research &amp; Design</bullet>
+            <bullet>Software Development (Java, Python)</bullet>
+            <bullet>Database Management (SQL)</bullet>
+            <bullet>Cloud Computing &amp; DevOps</bullet>
+        </bullets>
+        <cv_link>Portfolio New 1/img/Abdulelah_Alrashidi_CV_SoftwareEngineering.pdf</cv_link>
+        <image>Portfolio New 1/img/About-Abdulelah.png</image>
+    </about>
+
+    <!-- 3. قسم المهارات (Technical Skills) -->
+    <skills>
+        <skill>
+            <icon>fa-solid fa-code</icon>
+            <title>Backend Development</title>
+            <description>Developing robust logic and efficient server-side applications using Java (OOP) and Python for diverse business needs.</description>
+            <link>#</link>
+        </skill>
+        <skill>
+            <icon>fa-solid fa-cloud</icon>
+            <title>Cloud &amp; Infrastructure</title>
+            <description>Experience in simulation platforms like CloudBase, using Docker and virtual environments for seamless hosting.</description>
+            <link>#</link>
+        </skill>
+        <skill>
+            <icon>fa-solid fa-database</icon>
+            <title>Data Management</title>
+            <description>Designing and managing complex database systems with SQL, focusing on data integrity and high performance.</description>
+            <link>#</link>
+        </skill>
+    </skills>
+
+    <!-- 4. قسم المشاريع (Projects) -->
+    <projects>
+        <project>
+            <category>Cloud &amp; DevOps</category>
+            <title>CloudBase Hosting Platform</title>
+            <description>A cloud hosting simulation built with React.js, Vite, and Docker to bridge software engineering with DevOps.</description>
+            <link>https://portal.cloudbase.website/</link>
+            <image>Portfolio New 1/img/Logo CAR.jpeg</image>
+        </project>
+        <project>
+            <category>Java Development</category>
+            <title>Car Rental Management System</title>
+            <description>A desktop application developed using Java and OOP principles, focusing on file management and logic flow.</description>
+            <link>https://github.com/Lhu-i/Vehicle_Rental_System.git</link>
+            <image>Portfolio New 1/img/Logo CAR.jpeg</image>
+        </project>
+        <project>
+            <category>Artificial Intelligence / Security</category>
+            <title>AI Risk Assessment System</title>
+            <description>An advanced framework designed to identify, analyze, and mitigate potential risks and ethical concerns in AI models and deployments.</description>
+            <link>https://strong-clafoutis-0a203b.netlify.app/</link>
+            <image>Portfolio New 1/img/Logo AI Rask.png</image>
+        </project>
+        <project>
+            <category>Virtual Reality</category>
+            <title>Darb Zubaida VR Experience</title>
+            <description>An immersive Virtual Reality project focused on the historical Darb Zubaida route using VR technologies.</description>
+            <link>https://youtu.be/5jxzzwwtlP0?si=n8pW7YSTCQYQAsn1</link>
+            <image>Portfolio New 1/img/درب زبيده.png</image>
+        </project>
+    </projects>
+
+</portfolio>

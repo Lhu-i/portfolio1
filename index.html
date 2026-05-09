@@ -1,0 +1,107 @@
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portfolio | Abdulelah Alrashidi</title>
+    
+        <link rel="icon" href="img/logo_icon.png">
+    
+        <link rel="stylesheet" href="css/style.css">
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    </head>
+  <body>
+    <div class="bg-lines">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span>
+    </div>
+
+    <header>
+      <nav class="container">
+        <a href="#" class="logo"><img src="Portfolio New 1/img/logo-abdulelsh.png" alt="" /></a>
+
+        <div class="links" id="nav_links">
+          <span onclick="op_cl_Menu()" class="layer"></span>
+          <span onclick="op_cl_Menu()" class="close_menu"><i class="fa-solid fa-xmark"></i></span>
+          <a href="#" class="logo"><img src="Portfolio New 1/img/logo-abdulelsh.png" alt="" /></a>
+          <a class="active" href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#services">Technical Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="icons">
+          <a href="#"><i class="fa-brands fa-github"></i></a>
+          <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <span id="dark-mode-toggle" style="cursor: pointer;"><i class="fa-solid fa-moon"></i></span>
+          <span onclick="op_cl_Menu()" class="icon_menu"><i class="fa-solid fa-bars"></i></span>
+        </div>
+      </nav>
+    </header>
+
+    <!-- قسم الرئيسية -->
+    <div class="hero" id="home">
+      <!-- حاوية القسم الرئيسي من XML -->
+      <div class="container" id="xml-hero-container"></div>
+    </div>
+
+    <!-- قسم النبذة -->
+    <section class="about" id="about">
+      <!-- حاوية قسم النبذة من XML -->
+      <div class="container" id="xml-about-container"></div>
+    </section>
+
+    <!-- قسم المهارات -->
+    <section id="services" class="services">
+      <div class="container">
+        <div class="top_section">
+          <h2>Technical <span>Skills</span></h2>
+        </div>
+        <!-- حاوية المهارات من XML -->
+        <div class="boxs" id="xml-skills-container"></div>
+      </div>
+    </section>
+
+    <!-- قسم المشاريع -->
+    <section class="projects" id="projects">
+      <div class="container">
+        <div class="top_section">
+          <h2>Explore My Recent <span>Projects</span></h2>
+        </div>
+        <!-- حاوية المشاريع من XML -->
+        <div id="xml-projects-container"></div>
+      </div>
+    </section>
+
+    <!-- قسم التواصل (ثابت لا يحتاج XML) -->
+    <section class="contact" id="contact">
+      <div class="top_section">
+        <h2>Contact <span>Me</span></h2>
+      </div>
+
+      <div class="container">
+        <div class="soial-contact">
+          <h2>Get In Touch</h2>
+          <div class="links">
+            <a href="mailto:abdulelah.alrashidi@gmail.com"><i class="fa-solid fa-envelope"></i> abdulelah.alrashidi@gmail.com</a>
+            <a href="tel:+966530767021"><i class="fa-solid fa-phone"></i> +966 53 076 7021</a>
+            <a href="#"><i class="fa-brands fa-x-twitter"></i> @abdulelah</a>
+          </div>
+        </div>
+        <form action="">
+          <div class="inpts-form">
+            <input type="text" placeholder="Full Name" />
+            <input type="text" placeholder="Email" />
+            <input type="text" placeholder="Mobile Number" />
+            <input type="text" placeholder="Subject" />
+            <textarea rows="10" placeholder="Your Message"></textarea>
+          </div>
+          <button type="submit" class="btn">Send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
